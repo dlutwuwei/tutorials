@@ -1,0 +1,26 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: en-US
+branch: main
+exported_at: "2026-06-03T02:38:45Z"
+modules:
+    "":
+        dir_name: LLM Inference Engineering Curriculum
+        title: LLM Inference Engineering Curriculum
+        scope:
+            - README.md
+            - LLM_Inference_Engineer_Training_Plan.md
+        source_files: []
+        children:
+            - llm_inference_engineer_tutorial
+        depends_on: []
+        related_to: []
+    llm_inference_engineer_tutorial:
+        dir_name: LLM Inference Engineering Curriculum
+        title: LLM Inference Engineering Curriculum
+        scope:
+            - LLM_Inference_Engineer_Tutorial/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []

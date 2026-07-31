@@ -1,0 +1,1 @@
+A structured 12-week training program orchestrating foundational Python skills, Transformer theory, and production-grade inference deployment.

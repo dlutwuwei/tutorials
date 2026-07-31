@@ -1,0 +1,8 @@
+schema_version: 1
+module_path: llm_inference_engineer_tutorial
+title: LLM Inference Engineering Curriculum
+scope:
+    - LLM_Inference_Engineer_Tutorial/
+source_files: []
+depends_on: []
+related_to: []

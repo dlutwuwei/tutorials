@@ -1,0 +1,1 @@
+Python 3.9+ with PyTorch >=2.0.0, vLLM >=0.2.0 for high-throughput serving, TensorRT/ONNX for engine optimization, and FastAPI/Uvicorn for RESTful API exposure.

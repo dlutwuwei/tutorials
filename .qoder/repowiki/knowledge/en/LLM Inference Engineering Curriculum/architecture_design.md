@@ -1,0 +1,3 @@
+- The curriculum is orchestrated through a linear progression of three phases: Python/PyTorch basics, Transformer core principles, and inference framework deployment.
+- Cross-phase integration is enforced via cumulative practice projects that bridge theoretical concepts (e.g., Self-Attention) with engineering implementations (e.g., vLLM/PagedAttention).
+- Knowledge synthesis is driven by standardized weekly modules containing code snippets, architectural diagrams, and interview preparation guides.

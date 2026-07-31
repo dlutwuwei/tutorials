@@ -1,0 +1,3 @@
+- Structured into three progressive phases: foundational skills (Python/PyTorch), core LLM theory (Transformer/Quantization), and engineering practice (vLLM/TensorRT/Serving).
+- Each chapter functions as a self-contained module combining theoretical explanations, ASCII architectural diagrams, and executable Python code snippets.
+- Culminates in practical deployment guides using FastAPI and Docker, supported by interview preparation resources and glossary appendices.

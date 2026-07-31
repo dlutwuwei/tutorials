@@ -1,0 +1,3 @@
+- Extensive use of ASCII art diagrams within Markdown files to visualize complex concepts like PagedAttention memory layout and service architecture.
+- Integration of executable Python code blocks demonstrating real-world usage of libraries like vLLM, FastAPI, and PyTorch Profiler.
+- Consistent application of Python type hints and docstrings in code examples to model production-grade coding standards.

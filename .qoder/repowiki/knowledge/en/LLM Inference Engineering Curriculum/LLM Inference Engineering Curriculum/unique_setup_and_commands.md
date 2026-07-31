@@ -1,0 +1,2 @@
+- Requires NVIDIA GPU (RTX 3080+ or A100 recommended) with CUDA 11.8+ and Docker 20.10+ for containerized deployment labs.
+- Environment setup involves installing specific dependencies like bitsandbytes, accelerate, and tritonclient as defined in the root README.

@@ -1,0 +1,9 @@
+schema_version: 1
+module_path: ""
+title: LLM Inference Engineering Curriculum
+scope:
+    - README.md
+    - LLM_Inference_Engineer_Training_Plan.md
+source_files: []
+depends_on: []
+related_to: []
